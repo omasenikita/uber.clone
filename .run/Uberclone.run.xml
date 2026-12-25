@@ -1,0 +1,13 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Uberclone" type="Application" factoryName="Application">
+    <envs>
+      <env name="password" value="Nikie@22" />
+      <env name="JWT_SECRET" value="uy-uuuu-ikujt-uhjbg-eww-weerr-this-2026" />
+    </envs>
+    <option name="MAIN_CLASS_NAME" value="org.example.uberclone.Application" />
+    <module name="uberclone" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
